@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjay Sukumar M - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #e67e22;
+      --secondary-color: #2c3e50;
+      --bg-color: #f4f4f4;
+      --text-color: #333;
+      --card-bg: #fff;
+    }
+    [data-theme="dark"] {
+      --bg-color: #1a1a1a;
+      --text-color: #f0f0f0;
+      --secondary-color: #111;
+      --card-bg: #2c2c2c;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Roboto', sans-serif; line-height: 1.6; background-color: var(--bg-color); color: var(--text-color); transition: background 0.3s, color 0.3s; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    nav { position: sticky; top: 0; background: var(--secondary-color); padding: 10px 20px;
+          display: flex; justify-content: space-between; align-items: center; z-index: 1000; }
+    nav .logo { color: #fff; font-weight: bold; font-size: 1.5em; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { color: #fff; transition: 0.3s; }
+    nav ul li a:hover { color: var(--primary-color); }
+    .theme-toggle { background: var(--primary-color); border: none; padding: 5px 10px; border-radius: 5px; color: #fff; cursor: pointer; }
+
+    .menu-toggle { display: none; cursor: pointer; color: #fff; font-size: 1.5em; }
+
+    header { background: var(--secondary-color); color: #fff; padding: 100px 20px 60px; text-align: center; }
+    header h1 { font-size: 3em; margin-bottom: 10px; animation: fadeInDown 1s ease; }
+    header p { font-size: 1.2em; margin-bottom: 20px; animation: fadeIn 1.5s ease; }
+    header a { display: inline-block; padding: 10px 20px; background: var(--primary-color); color: #fff; border-radius: 5px; transition: 0.3s; animation: fadeIn 2s ease; }
+    header a:hover { background: #d35400; }
+
+    section { padding: 60px 20px; }
+    section h2 { text-align: center; margin-bottom: 40px; font-size: 2.5em; color: var(--secondary-color); }
+
+    .skills, .certifications, .projects { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .skill, .cert, .project { background: var(--card-bg); padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s, background 0.3s, color 0.3s; }
+    .project:hover, .skill:hover, .cert:hover { transform: translateY(-5px); }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .project img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px 10px 0 0; }
+    .project-content { padding: 15px; }
+
+    .contact { text-align: center; }
+    .contact a { display: inline-block; margin: 10px; padding: 10px 20px; background: var(--primary-color); color: #fff; border-radius: 5px; transition: 0.3s; }
+    .contact a:hover { background: #d35400; }
+
+    footer { text-align: center; padding: 20px; background: var(--secondary-color); color: #fff; }
+
+    @media (max-width:768px){
+      nav ul { flex-direction: column; gap: 10px; display: none; }
+      nav ul.active { display: flex; }
+      .menu-toggle { display: block; }
+    }
+
+    @keyframes fadeInDown { 0% { opacity:0; transform: translateY(-50px); } 100% { opacity:1; transform: translateY(0); } }
+    @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+  </style>
+</head>
+<body data-theme="light">
+
+<nav>
+  <div class="logo">Sanjay Sukumar M</div>
+  <div class="menu-toggle">&#9776;</div>
+  <ul>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="theme-toggle">Dark Mode</button>
+</nav>
+
+<header>
+  <h1>Sanjay Sukumar M</h1>
+  <p>Frontend Developer | ECE Student | UI/UX Designer | Data Analytics Enthusiast</p>
+  <a href="#projects">View Projects</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="skills" style="flex-direction: column; max-width: 800px; margin: auto; text-align: center;">
+    <p>Hello! I’m Sanjay Sukumar M, a passionate Frontend Developer and ECE student. I love designing intuitive and responsive web interfaces, exploring UI/UX trends, and leveraging data analytics to make informed design decisions. I have hands-on experience in HTML, CSS, JavaScript, Figma, Python, and Excel. I enjoy working on projects that combine creativity with technical skills to deliver seamless user experiences.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="skills">
+    <div class="skill"><strong>B.E. ECE</strong><br>SSN College of Engineering (2022–2026)<br>CGPA: 7.389</div>
+    <div class="skill"><strong>Class 12</strong><br>Sri Vaiyapuri Vidyalaya (2021–2022)<br>Percentage: 91.5%</div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="skills">
+    <div class="skill">
+      <strong>Sterling Software Pvt Ltd</strong><br>Internship (June – July 2025)<br>Chennai
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Python</div>
+    <div class="skill">HTML, CSS, JavaScript</div>
+    <div class="skill">SQL (Basics)</div>
+    <div class="skill">Figma</div>
+    <div class="skill">MATLAB</div>
+    <div class="skill">Cadence</div>
+    <div class="skill">Xilinx</div>
+    <div class="skill">GitHub</div>
+    <div class="skill">Excel</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <img src="https://via.placeholder.com/400x200.png?text=User+Login+Portal" alt="User Login Portal">
+      <div class="project-content">
+        <h3>Frontend Mini Project – User Login Portal</h3>
+        <p>Developed a mini project using HTML, CSS, and JavaScript to create a user login page with functionalities to add and remove users dynamically.</p>
+      </div>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/400x200.png?text=Waste+Segregation+IoT" alt="Waste Segregation IoT">
+      <div class="project-content">
+        <h3>Waste Segregation Management using IoT</h3>
+        <p>Automated classification of waste into biodegradable and non-biodegradable using sensors and microcontrollers. Promotes efficient recycling via real-time monitoring and smart alerts.</p>
+      </div>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/400x200.png?text=Calorie+Prediction" alt="Calories Burnt Prediction">
+      <div class="project-content">
+        <h3>Calories Burnt Prediction using XGBoost Regression</h3>
+        <p>Built an ML model to predict energy expenditure using features like age, gender, heart rate, and exercise duration. Enables accurate, personalized fitness tracking.</p>
+      </div>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/400x200.png?text=E-commerce+UIUX" alt="E-commerce UI/UX">
+      <div class="project-content">
+        <h3>E-Commerce Website UI/UX Design</h3>
+        <p>Designed a responsive and user-friendly shopping website using Figma with intuitive navigation and modern layout principles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="certifications">
+    <div class="cert">Udemy: Web & Mobile Designer (UI/UX, Figma) – Jan 2024 – Jun 2024</div>
+    <div class="cert">Udemy: Microsoft Excel for Data Analysis – Jul 2025 – Aug 2025</div>
+    <div class="cert">Complete Data Analyst Bootcamp (Basics to Advanced) – Sep 2025 – Present</div>
+  </div>
+</section>
+
+<section id="leadership">
+  <h2>Leadership</h2>
+  <div class="skills">
+    <div class="skill">Event Coordinator – AECE</div>
+    <div class="skill">Event Management Head – NSS</div>
+    <div class="skill">Student Alumni Representative – ECE</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a href="tel:+917339673551">📞 +91 7339673551</a>
+    <a href="mailto:sanjay2210524@ssn.edu.in">📧 sanjay2210524@ssn.edu.in</a>
+    <a href="https://linkedin.com/in/sanjay-sukumar-m-159070280" target="_blank">🔗 LinkedIn</a>
+    <a href="https://github.com/yourgithub" target="_blank">💻 GitHub</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Sanjay Sukumar M. All Rights Reserved.
+</footer>
+
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navUl = document.querySelector('nav ul');
+  menuToggle.addEventListener('click', () => navUl.classList.toggle('active'));
+
+  const themeBtn = document.querySelector('.theme-toggle');
+  themeBtn.addEventListener('click', () => {
+    const currentTheme = document.body.getAttribute('data-theme');
+    document.body.setAttribute('data-theme', currentTheme === 'light' ? 'dark' : 'light');
+    themeBtn.textContent = currentTheme === 'light' ? 'Light Mode' : 'Dark Mode';
+  });
+</script>
+
+</body>
+</html>
